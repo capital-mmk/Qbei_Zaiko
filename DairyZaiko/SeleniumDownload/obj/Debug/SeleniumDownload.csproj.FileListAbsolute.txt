@@ -1,0 +1,45 @@
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\bin\Debug\SeleniumDownload.exe.config
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\bin\Debug\SeleniumDownload.exe
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\bin\Debug\SeleniumDownload.pdb
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\bin\Debug\WebDriver.dll
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\bin\Debug\WebDriver.xml
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.csprojResolveAssemblyReference.cache
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.Properties.Resources.resources
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.GenerateResource.Cache
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.exe
+C:\Users\OWNER\Documents\Visual Studio 2017\Projects\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.pdb
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\bin\Debug\SeleniumDownload.exe.config
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\bin\Debug\SeleniumDownload.exe
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\bin\Debug\SeleniumDownload.pdb
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\bin\Debug\WebDriver.dll
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\bin\Debug\WebDriver.xml
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.Properties.Resources.resources
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.GenerateResource.cache
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.CoreCompileInputs.cache
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.CopyComplete
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.exe
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.pdb
+C:\Users\logistics\Desktop\SeleniumDownload\SeleniumDownload\obj\Debug\SeleniumDownload.csprojAssemblyReference.cache
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\bin\Debug\SeleniumDownload.exe.config
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\bin\Debug\SeleniumDownload.exe
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\bin\Debug\SeleniumDownload.pdb
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\bin\Debug\WebDriver.dll
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\bin\Debug\WebDriver.xml
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.csprojAssemblyReference.cache
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.Properties.Resources.resources
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.GenerateResource.cache
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.CoreCompileInputs.cache
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.CopyComplete
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.exe
+D:\修正Qbei(20200306)\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.pdb
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\bin\Debug\SeleniumDownload.exe.config
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\bin\Debug\SeleniumDownload.exe
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\bin\Debug\SeleniumDownload.pdb
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\bin\Debug\WebDriver.dll
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\bin\Debug\WebDriver.xml
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.Properties.Resources.resources
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.GenerateResource.cache
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.CoreCompileInputs.cache
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.csproj.CopyComplete
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.exe
+G:\Inventory_Update\DairyZaiko\SeleniumDownload\obj\Debug\SeleniumDownload.pdb
